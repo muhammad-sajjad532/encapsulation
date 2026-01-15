@@ -1,0 +1,14 @@
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\bin\Debug\net10.0\encapsulation.exe
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\bin\Debug\net10.0\encapsulation.deps.json
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\bin\Debug\net10.0\encapsulation.runtimeconfig.json
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\bin\Debug\net10.0\encapsulation.dll
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\bin\Debug\net10.0\encapsulation.pdb
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\obj\Debug\net10.0\encapsulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\obj\Debug\net10.0\encapsulation.AssemblyInfoInputs.cache
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\obj\Debug\net10.0\encapsulation.AssemblyInfo.cs
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\obj\Debug\net10.0\encapsulation.csproj.CoreCompileInputs.cache
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\obj\Debug\net10.0\encapsulation.dll
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\obj\Debug\net10.0\refint\encapsulation.dll
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\obj\Debug\net10.0\encapsulation.pdb
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\obj\Debug\net10.0\encapsulation.genruntimeconfig.cache
+C:\Users\ms777\OneDrive\Desktop\c#firstApi\oop\Encapsulation\encapsulation\obj\Debug\net10.0\ref\encapsulation.dll
